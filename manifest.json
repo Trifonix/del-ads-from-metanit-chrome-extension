@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Metanit — убрать рекламу",
+  "version": "1.1.0",
+  "description": "Скрывает рекламу Яндекса и правый сайдбар на metanit.com",
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.metanit.com/*", "*://metanit.com/*"],
+      "css": ["hide-ads.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
